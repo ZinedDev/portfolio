@@ -23,7 +23,7 @@ export default function Project({data, index}: ProjectProps) {
         viewport={{once: false}}
         transition={{duration: 1, type: "spring", stiffness: 100, delay: index * 0.1}}
         onClick={() => setShow((show) => !show)}
-        className={"relative w-87.5 max-sm:w-full h-max  cursor-pointer"}>
+        className={"relative w-87.5 max-sm:w-full h-max cursor-pointer"}>
       <img
           src={data.url}
           alt="Project Image"
