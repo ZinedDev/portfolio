@@ -389,17 +389,17 @@ export const questions = [
     {
         question: 'What is your experience level concerning web development?',
         answer:
-            'I am still at the beginning stage, but I have been working on various projects since December 2025, expanding my knowledge, skills and stack on a daily basis.',
+            'I am still at the beginning stage, but I have been working on various projects since December 2025, expanding my knowledge and skills on a daily basis.',
     },
     {
         question: 'What is your experience level concerning game development? ',
         answer:
-            'I still have no professional experience making games. But after working on various personal game projects since 2022, I would consider myself an intermediate practitioner. Knowledgeable but still learning and improving.',
+            'I still have no professional experience making games, but after working on several personal game projects since 2022, I would consider myself an intermediate practitioner. Knowledgeable but still learning and improving.',
     },
     {
         question: 'Do you use AI in your development process? ',
         answer:
-        'Yes, I have been using AI for about a year now. What I use it most for is optimization, debugging and last but not least research and explanation. ' +
+        'Yes, I do. What I use it most for is optimization, debugging and last but not least research and explanation. ' +
             'Using AI has helped me to break down complex themes and understand them more easily. It has facilitated my learning process and made my workflows more efficient.',
     },
 
