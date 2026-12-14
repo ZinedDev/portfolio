@@ -3,10 +3,13 @@ import Project from "./sub/Project.tsx";
 import {projectsData, projectsButton} from "../assets";
 import {useEffect, useRef, useState} from "react";
 import {animate, motion} from "framer-motion";
+import {useLanguage} from "../i18n/language.ts";
+import {ui} from "../i18n/strings.ts";
 
 
 export default function Projects() {
 
+    const {t} = useLanguage();
     const [tech, setTech] = useState("All");
     const [index, setIndex] = useState(0);
     const prevIndex = useRef(0); // does not trigger re-render on change
@@ -23,7 +26,7 @@ export default function Projects() {
 
     return (
         <div className={"min-h-screen flex flex-col items-center pt-24 max-sm:pt-10"}>
-        <Heading text={"Projects"} />
+        <Heading text={t(ui.projectsHeading)} />
             <div className={"flex flex-wrap items-center justify-center gap-5 max-sm:gap-2 py-5 max-sm:py-2 px-2"}>
                 {projectsButton.map((buttonText, i) => (
                     <motion.button
@@ -50,7 +53,7 @@ export default function Projects() {
                         }}
                         className={"border border-yellow-600 rounded-xl p-2 max-sm:p-1.5 text-sm max-sm:text-xs font-light tracking-wider text-gray-600 dark:text-white bg-amber-100 dark:bg-zinc-600 transition-colors duration-500"}
                     >
-                        {buttonText}
+                        {buttonText === "All" ? t(ui.filterAll) : buttonText}
                     </motion.button>
                 ))}
             </div>
@@ -61,7 +64,7 @@ export default function Projects() {
                 })
                     .map((data, i) => (
                         <motion.div
-                            key={`id-${data.name}`}
+                            key={`id-${data.id}`}
                             layout
                             transition={{ layout: { type: "spring", stiffness: 100, restDelta: 10 } }}
                         >

@@ -2,10 +2,13 @@ import {heroIcons} from "../assets";
 import {motion} from "framer-motion";
 import type {Variants} from "framer-motion";
 import {useState} from "react";
+import {useLanguage} from "../i18n/language.ts";
+import {ui} from "../i18n/strings.ts";
 
 
 export default function Hero() {
 
+    const {t} = useLanguage();
     const [buttonHover, setButtonHover] = useState(false);
 
     const variants: Variants = {
@@ -34,7 +37,7 @@ export default function Hero() {
                     variants={{hidden: {opacity: 0, y: -100}, visible: {opacity: 1, y: 0}}}
                     transition={{duration: 0.4, delay: 0.2, type: "spring", stiffness: 100}}
                     viewport={{once: false}}
-                    className={"flex flex-col items-center justify-center gap-y-3 font-light capitalize"}>
+                    className={"flex flex-col items-center justify-center gap-y-3 font-light"}>
                     <div className={"relative flex items-center justify-center"}>
                         <motion.span
                             aria-hidden="true"
@@ -54,18 +57,18 @@ export default function Hero() {
                         </h1>
                     </div>
                     <p className={"text-center text-xl max-sm:text-base tracking-wide text-gray-600 dark:text-gray-300 normal-case transition-colors duration-500"}>
-                        Junior Developer · Java &amp; React · Unreal Engine &amp; C++
+                        {t(ui.heroRole)}
                     </p>
                     <p className={"text-center text-sm tracking-wide text-gray-500 dark:text-gray-400 normal-case transition-colors duration-500"}>
-                        Hamburg, Germany
+                        {t(ui.heroLocation)}
                     </p>
                 </motion.div>
                 <div className={'mt-8 flex items-center justify-center gap-x-10 text-3xl text-yellow-600'}>
                     {heroIcons.map((icon, i) => (
                         <motion.a
                             href={icon.id}
-                            aria-label={icon.label}
-                            key={'#' + i + '-' + icon.label}
+                            aria-label={t(icon.label)}
+                            key={icon.id}
                             target={icon.id.startsWith("http") || icon.id.startsWith("www") ? "_blank" : "_self"}
                             rel={icon.id.startsWith("http") || icon.id.startsWith("www") ? "noreferrer" : ""}
                             custom={i}
@@ -87,12 +90,12 @@ export default function Hero() {
                     transition={{duration: .4, delay: 0.2, type: "spring", stiffness: 100}}
                     viewport = {{once: false}}
                     className={
-                        "mx-auto mt-6 block w-max px-2 py-1 rounded-lg font-light capitalize tracking-wider text-white bg-red-600 hover:bg-red-500 transition-colors duration-200  "
+                        "mx-auto mt-6 block w-max px-2 py-1 rounded-lg font-light tracking-wider text-white bg-red-600 hover:bg-red-500 transition-colors duration-200  "
                     }
                     onMouseEnter={() => setButtonHover(true)}
                     onMouseLeave={() => setButtonHover(false)}
                 >
-                    Talk to me
+                    {t(ui.talkToMe)}
                 </motion.a>
             </div>
         </div>

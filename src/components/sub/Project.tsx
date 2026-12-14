@@ -1,6 +1,8 @@
 import {motion} from "framer-motion";
 import {useState} from "react";
 import type {ProjectData} from "../../assets";
+import {useLanguage} from "../../i18n/language.ts";
+import {ui} from "../../i18n/strings.ts";
 
 interface ProjectProps {
     data: ProjectData;
@@ -9,6 +11,7 @@ interface ProjectProps {
 
 export default function Project({data, index}: ProjectProps) {
 
+    const {t} = useLanguage();
     const [show, setShow] = useState(false);
 
     return (
@@ -27,11 +30,11 @@ export default function Project({data, index}: ProjectProps) {
             role="button"
             tabIndex={0}
             aria-expanded={show}
-            aria-label={`${data.name}: show details`}
+            aria-label={`${t(data.name)}: ${t(ui.showDetails)}`}
             className={"relative w-87.5 max-sm:w-full h-max cursor-pointer"}>
             <img
                 src={data.url}
-                alt={`Screenshot of ${data.name}`}
+                alt={`${t(ui.screenshotOf)} ${t(data.name)}`}
                 loading="lazy"
                 width={data.width}
                 height={data.height}
@@ -42,10 +45,10 @@ export default function Project({data, index}: ProjectProps) {
                 animate={{opacity: show ? 1 : 0}}
                 className={`absolute top-0 w-full h-full flex flex-col items-center justify-center gap-y-2 bg-amber-100 dark:bg-zinc-600 p-5 rounded-lg border border-yellow-600 transition-colors duration-500 ${show ? "" : "pointer-events-none"}`}>
                 <h2 className={"text-lg font-bold tracking-wide text-center text-gray-600 dark:text-white transition-colors duration-500"}>
-                    {data.name}
+                    {t(data.name)}
                 </h2>
                 <p className={"text-sm text-center text-gray-600 dark:text-white transition-colors duration-500"}>
-                    {data.desc}
+                    {t(data.desc)}
                 </p>
                 {data.link && (
                     <a
@@ -56,7 +59,7 @@ export default function Project({data, index}: ProjectProps) {
                         onClick={(e) => e.stopPropagation()}
                         className={"mt-1 rounded-full px-3 py-1 text-sm font-light text-white bg-red-600 hover:bg-red-500 transition-colors duration-200"}
                     >
-                        {data.link.label} ↗
+                        {t(data.link.label)} ↗
                     </a>
                 )}
             </motion.div>

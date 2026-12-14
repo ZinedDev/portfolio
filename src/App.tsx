@@ -5,8 +5,12 @@ import Toggle from "./components/sub/Toggle.tsx";
 import Load from "./components/sub/Load.tsx";
 import {motion} from "framer-motion";
 import {sections} from "./assets/Sections.tsx";
+import {useLanguage} from "./i18n/language.ts";
+import {ui} from "./i18n/strings.ts";
 
 function App() {
+
+    const {t} = useLanguage();
 
     const [id, setId] = useState("home");
     const compsRef = useRef<HTMLDivElement>(null);
@@ -71,7 +75,7 @@ function App() {
                             >
                                 <Suspense fallback={
                                     <div className="h-full w-full flex items-center justify-center text-yellow-600">
-                                        Loading...
+                                        {t(ui.loading)}
                                     </div>}
                                 >
                                     {section.component}

@@ -1,8 +1,11 @@
 import Heading from "./sub/Heading.tsx";
 import {techStack} from "../assets";
 import {motion} from "framer-motion";
+import {useLanguage} from "../i18n/language.ts";
+import {ui} from "../i18n/strings.ts";
 
 export default function Skills() {
+    const {t} = useLanguage();
 
     const variants = {
         visible: (i: number) => ({
@@ -19,7 +22,7 @@ export default function Skills() {
 
     return (
         <div className={"min-h-screen flex flex-col items-center justify-center"}>
-            <Heading text={"Skills"}/>
+            <Heading text={t(ui.skillsHeading)}/>
             <div className={"w-full flex flex-wrap justify-between gap-5 px-5 max-sm:px-2"}>
                 {techStack.map((data, i) => (
                     <motion.div

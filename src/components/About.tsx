@@ -5,16 +5,19 @@ import {aboutText, downloadIcon, arrowLeftIcon, professions} from "../assets";
 import {motion, AnimatePresence} from "framer-motion";
 import {useState} from "react";
 import Profession from "./sub/Profession.tsx";
+import {useLanguage} from "../i18n/language.ts";
+import {ui} from "../i18n/strings.ts";
 
 export default function About() {
 
     // index of the profession whose text is shown; null shows the intro text
+    const {t} = useLanguage();
     const [active, setActive] = useState<number | null>(null);
-    const text = active === null ? aboutText : professions[active].text;
+    const text = t(active === null ? aboutText : professions[active].text);
 
     return (
         <div className={"min-h-screen flex flex-col items-center justify-center"}>
-            <Heading text={"About Me"}/>
+            <Heading text={t(ui.aboutHeading)}/>
             <div className={"w-full flex flex-row items-center justify-between gap-x-10"}>
                 <motion.img
                     initial={{opacity: 0}}
@@ -22,7 +25,7 @@ export default function About() {
                     transition={{duration: .6, delay: .1}}
                     viewport={{once: false}}
                     src={AboutImage}
-                    alt="About Me"
+                    alt=""
                     loading="lazy"
                     width={400}
                     height={400}
@@ -33,7 +36,7 @@ export default function About() {
                     whileInView={{opacity: 1, scale: 1}}
                     transition={{delay: 0.1, type: "spring", stiffness: window.innerWidth > 768 ? 60 : 30}}
                     viewport={{once: false}}
-                    className={"relative content-center place-content-evenly h-60 max-sm:h-80 flex flex-col w-full max-w-200 p-5 xl:right-15 text-justify border border-yellow-600 rounded-xl bg-amber-100 dark:bg-zinc-600 transition-colors duration-500"}
+                    className={"relative content-center place-content-evenly min-h-60 max-sm:min-h-80 flex flex-col w-full max-w-200 p-5 xl:right-15 text-justify border border-yellow-600 rounded-xl bg-amber-100 dark:bg-zinc-600 transition-colors duration-500"}
                 >
                     <AnimatePresence mode={"wait"}>
                         <motion.p
@@ -63,7 +66,7 @@ export default function About() {
                     "bg-red-600 hover:bg-red-500 font-light text-white transition-colors duration-200"
                 }
             >
-                <span>Download</span>
+                <span>{t(ui.download)}</span>
                 <span className={"text-xl"}>{downloadIcon}</span>
             </motion.a>
             <span
@@ -114,7 +117,7 @@ export default function About() {
                         className={"cursor-pointer"}
                     >
                         <Profession
-                            title={profession.title}
+                            title={t(profession.title)}
                         >
                             {profession.icon}
                         </Profession>
