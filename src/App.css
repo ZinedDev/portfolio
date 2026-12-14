@@ -1,19 +1,15 @@
 @import "tailwindcss";
-@import "@fontsource/outfit";
+@import "@fontsource-variable/outfit";
 
 @variant dark (&:where(.dark, .dark *));
 
 @theme {
-    --font-outfit: "outfit", sans-serif;
+    --font-sans: "Outfit Variable", ui-sans-serif, system-ui, sans-serif;
     --breakpoint-xl: 1400px;
     --breakpoint-lg: 1150px;
     --breakpoint-md: 767px;
     --breakpoint-sm: 639px;
     --breakpoint-xs: 393px;
-}
-
-body {
-    --font-family: var(--font-outfit), serif;
 }
 
 html {

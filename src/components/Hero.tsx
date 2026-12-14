@@ -91,7 +91,7 @@ export default function Hero() {
                     >
                         <img
                             src={HeroImage}
-                            alt="a capoeira roda"
+                            alt="Illustration of a developer workspace with code, games and apps"
                             width={400}
                             height={400}
                             className={"relative h-auto w-150 max-sm:w-80 border-yellow-600"}
@@ -109,9 +109,15 @@ export default function Hero() {
                             Hi
                         </motion.span>
                     </motion.div>
-                    {/*<h1 className={"text-center text-3xl font-bold tracking-wider text-gray-500 dark:text-white transition-colors"}>My name is Chiko*/}
-                    {/*    &</h1>*/}
-                    {/*<p className={"text-lg tracking-wider text-gray-700 dark:text-gray-200 transition-colors"}>I like Capoeira 👌</p>*/}
+                    <h1 className={"mt-4 text-center text-3xl max-sm:text-2xl font-semibold tracking-wider text-gray-700 dark:text-white transition-colors duration-500"}>
+                        Deniz Waßmuth
+                    </h1>
+                    <p className={"text-center text-lg max-sm:text-base tracking-wide text-gray-600 dark:text-gray-300 normal-case transition-colors duration-500"}>
+                        Junior Developer · Java &amp; React · Unreal Engine &amp; C++
+                    </p>
+                    <p className={"text-center text-sm tracking-wide text-gray-500 dark:text-gray-400 normal-case transition-colors duration-500"}>
+                        Hamburg, Germany
+                    </p>
                 </motion.div>
                 <div className={'mt-8 flex items-center justify-center gap-x-10 text-3xl text-yellow-600'}>
                     {heroIcons.map((icon, i) => (
