@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import Heading from "./sub/Heading.tsx";
+import LegalLinks from "./sub/LegalLinks.tsx";
 import {motion} from "framer-motion";
 
 export default function Contact() {
@@ -143,6 +144,7 @@ export default function Contact() {
                     />
                     <textarea
                         name="message"
+                        placeholder="Message"
                         value={formData.message}
                         onChange={handleChange}
                         required
@@ -161,6 +163,7 @@ export default function Contact() {
                     )}
                 </motion.form>
             </div>
+            <LegalLinks/>
         </div>
     )
 }

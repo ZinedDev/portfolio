@@ -1,4 +1,5 @@
 import Heading from "./sub/Heading.tsx";
+import LegalLinks from "./sub/LegalLinks.tsx";
 import Question from "./sub/Question.tsx";
 import {questions} from "../assets";
 
@@ -13,6 +14,7 @@ export default function Questions() {
                     ))}
                 </ul>
             </div>
+            <LegalLinks/>
         </div>
     )
 }
