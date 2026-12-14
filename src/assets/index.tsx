@@ -83,76 +83,33 @@ export const aboutText =
     "You can also download a tech stack focused version of my resume by clicking the red button below."
 // End of About Me
 
+// Skills: SVGs extracted once from the tech-stack-icons package (the package itself bundles 690+ icons, ~8.7 MB)
+const skillIcons = import.meta.glob<string>('./skills/*.svg', {eager: true, query: '?url', import: 'default'})
+const skillIcon = (file: string) => skillIcons[`./skills/${file}.svg`]
+
 export const techStack = [
-    {
-        name: 'Unreal Engine',
-    },
-    {
-        name: 'C++',
-    },
-    {
-        name: 'Java',
-    },
-    {
-        name: 'TypeScript',
-    },
-    {
-        name: 'HTML5',
-    },
-    {
-        name: 'CSS3',
-    },
-    {
-        name: 'TailwindCSS',
-    },
-    {
-        name: 'Rider',
-    },
-    // {
-    //     name: 'IntelliJ',
-    // },
-    {
-        name: 'Visual Studio',
-    },
-    {
-        name: 'VS Code',
-    },
-    {
-        name: 'Spring',
-    },
-    {
-        name: 'React',
-    },
-    {
-        name: 'Vite JS',
-    },
-    {
-        name: 'Motion',
-    },
-    {
-        name: 'OpenAI',
-    },
-    {
-        name: 'Github',
-    },
-    {
-        name: 'Copilot Github',
-    },
-    {
-        name: 'Sonar Qube',
-    },
-    {
-        name: 'MongoDB',
-    },
-    {
-        name: 'Postman',
-    },
-    {
-        name: 'NPM',
-    },
-    {
-        name: 'Vercel',
-    },
+    {name: 'Unreal Engine', icon: skillIcon('unrealengine')},
+    {name: 'C++', icon: skillIcon('cpp')},
+    {name: 'Java', icon: skillIcon('java')},
+    {name: 'TypeScript', icon: skillIcon('typescript')},
+    {name: 'HTML5', icon: skillIcon('html5')},
+    {name: 'CSS3', icon: skillIcon('css3')},
+    {name: 'TailwindCSS', icon: skillIcon('tailwindcss')},
+    {name: 'Rider', icon: skillIcon('rider')},
+    {name: 'Visual Studio', icon: skillIcon('visualstudio')},
+    {name: 'VS Code', icon: skillIcon('vscode')},
+    {name: 'Spring', icon: skillIcon('spring')},
+    {name: 'React', icon: skillIcon('react')},
+    {name: 'Vite JS', icon: skillIcon('vitejs')},
+    {name: 'Motion', icon: skillIcon('motion')},
+    {name: 'OpenAI', icon: skillIcon('openai')},
+    {name: 'Github', icon: skillIcon('github')},
+    {name: 'Copilot Github', icon: skillIcon('copilotgithub')},
+    {name: 'Sonar Qube', icon: skillIcon('sonarqube')},
+    {name: 'MongoDB', icon: skillIcon('mongodb')},
+    {name: 'Postman', icon: skillIcon('postman')},
+    {name: 'NPM', icon: skillIcon('npm')},
+    {name: 'Vercel', icon: skillIcon('vercel')},
 ]
 
 

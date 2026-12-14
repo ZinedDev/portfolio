@@ -15,9 +15,6 @@ export default defineConfig({
       output: {
         manualChunks(id) {
           if (id.includes('node_modules')) {
-            if (id.includes('tech-stack-icons')) {
-              return 'vendor-icons';
-            }
             if (id.includes('framer-motion')) {
               return 'vendor-framer';
             }

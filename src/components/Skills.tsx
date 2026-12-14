@@ -1,7 +1,6 @@
 import Heading from "./sub/Heading.tsx";
 import {techStack} from "../assets";
 import {motion} from "framer-motion";
-import StackIcon from "tech-stack-icons";
 
 export default function Skills() {
 
@@ -48,16 +47,13 @@ export default function Skills() {
                         }}
                         viewport={{ once: false}}
                         className={"flex items-center justify-center gap-x-2 p-2 max-sm:p-1 border rounded-xl border-yellow-600 bg-amber-100 dark:bg-zinc-600 transition-colors duration-500"}>
-                        {/*<img*/}
-                        {/*    key={i}*/}
-                        {/*    src={data.icon}*/}
-                        {/*    alt= {data.name + " Icon"}*/}
-                        {/*    width={100}*/}
-                        {/*    height={100}*/}
-                        {/*    className={"h-auto w-10"}*/}
-                        {/*/>*/}
-                        <StackIcon
-                            name={data.name.toLowerCase().replace(' ', '')}
+                        <img
+                            src={data.icon}
+                            alt=""
+                            aria-hidden="true"
+                            width={40}
+                            height={40}
+                            loading="lazy"
                             className="h-auto w-10 max-xs:w-8"
                         />
                         <p className={"text-sm text-gray-600 dark:text-white transition-colors duration-500 max-sm:hidden"}>
