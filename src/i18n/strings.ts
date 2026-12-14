@@ -16,7 +16,7 @@ export const ui = {
         en: "Junior Developer · Java & React · Unreal Engine & C++",
     },
     heroLocation: {de: "Hamburg, Deutschland", en: "Hamburg, Germany"},
-    talkToMe: {de: "Sprich mich an", en: "Talk to me"},
+    talkToMe: {de: "Kontakt", en: "Talk to me"},
     aboutHeading: {de: "Über mich", en: "About Me"},
     download: {de: "Lebenslauf (englisch)", en: "Download CV"},
     skillsHeading: {de: "Skills", en: "Skills"},
