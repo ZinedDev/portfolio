@@ -79,7 +79,7 @@ export const arrowLeftIcon = <ArrowLeftSFillIcon />
 export const aboutText =
     "Well, hello there!? \n" +
     "I am Deniz... thank you for visiting! \n\n" +
-    "Hover over the icons at the bottom to check out my experiences, skills and interests and learn what I am about. \n"+
+    "Hover over or tap the icons at the bottom to check out my experiences, skills and interests and learn what I am about. \n"+
     "You can also download a tech stack focused version of my resume by clicking the red button below."
 // End of About Me
 

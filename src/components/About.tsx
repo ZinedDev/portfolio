@@ -8,7 +8,9 @@ import Profession from "./sub/Profession.tsx";
 
 export default function About() {
 
-    const [text, setText] = useState(aboutText);
+    // index of the profession whose text is shown; null shows the intro text
+    const [active, setActive] = useState<number | null>(null);
+    const text = active === null ? aboutText : professions[active].text;
 
     return (
         <div className={"min-h-screen flex flex-col items-center justify-center"}>
@@ -35,7 +37,7 @@ export default function About() {
                 >
                     <AnimatePresence mode={"wait"}>
                         <motion.p
-                            key={text === aboutText ? "default" : text}
+                            key={active ?? "default"}
                             initial={{opacity: 0, x: -5}}
                             animate={{opacity: 1, x: 0}}
                             exit={{opacity: 0, x: 20}}
@@ -74,8 +76,21 @@ export default function About() {
                 {professions.map((profession, i) => (
                     <motion.div
                         key={i}
-                        onMouseOver={() => setText(profession.text)}
-                        onMouseOut={() => setText(aboutText)}
+                        // hover only for real mice; touch screens toggle the text by tapping
+                        onPointerEnter={(e) => e.pointerType === "mouse" && setActive(i)}
+                        onPointerLeave={(e) => e.pointerType === "mouse" && setActive(null)}
+                        onClick={(e) => e.nativeEvent instanceof PointerEvent && e.nativeEvent.pointerType === "mouse"
+                            ? setActive(i)
+                            : setActive((current) => current === i ? null : i)}
+                        onKeyDown={(e) => {
+                            if (e.key === "Enter" || e.key === " ") {
+                                e.preventDefault();
+                                setActive((current) => current === i ? null : i);
+                            }
+                        }}
+                        role="button"
+                        tabIndex={0}
+                        aria-pressed={active === i}
                         custom={i}
                         initial="hidden"
                         whileInView="visible"
