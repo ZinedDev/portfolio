@@ -127,13 +127,14 @@ export const arrowLeftIcon = <ArrowLeftSFillIcon />
 export const aboutText: Localized = {
     en: "Well, hello there!? \n" +
         "I am Deniz... thank you for visiting! \n\n" +
-        "Hover over or tap the icons at the bottom to check out my experiences, skills and interests and learn what I am about. \n" +
-        "You can also download a tech stack focused version of my resume by clicking the red button below.",
+        "Hover over (desktop) / tap (mobile) the icons at the bottom to check out my experiences, skills and interests and learn what I am about.",
     de: "Hallo und herzlich willkommen! \n" +
         "Ich bin Deniz, schön, dass du vorbeischaust! \n\n" +
-        "Fahr mit der Maus über die Symbole unten oder tippe sie an, um mehr über meine Erfahrungen, Fähigkeiten und Interessen zu erfahren. \n" +
-        "Über den roten Button unten kannst du außerdem meinen englischen Lebenslauf mit Fokus auf meine Tech-Kenntnisse herunterladen.",
+        "Fahr mit der Maus über die Symbole unten (Desktop) / tippe sie an (mobil), um mehr über meine Erfahrungen, Fähigkeiten und Interessen zu erfahren.",
 }
+
+// CV download in the About section: hidden for now, file and button code are kept
+export const SHOW_CV_DOWNLOAD = false
 // End of About Me
 
 // Skills: SVGs extracted once from the tech-stack-icons package (the package itself bundles 690+ icons, ~8.7 MB)
@@ -276,17 +277,17 @@ import QuestionAnswerLineIcon from 'remixicon-react/QuestionAnswerLineIcon'
 export const navbarData = [
     {
         id: 'home',
-        name: {de: 'Start', en: 'Home'},
+        name: {de: 'Home', en: 'Home'},
         icon: <Home5LineIcon />,
     },
     {
         id: 'about',
-        name: {de: 'Über mich', en: 'About'},
+        name: {de: 'About', en: 'About'},
         icon: <UserLineIcon />,
     },
     {
         id: 'skills',
-        name: {de: 'Kenntnisse', en: 'Skills'},
+        name: {de: 'Skills', en: 'Skills'},
         icon: <BriefcaseLineIcon />,
     },
     {

@@ -19,7 +19,7 @@ export const ui = {
     talkToMe: {de: "Sprich mich an", en: "Talk to me"},
     aboutHeading: {de: "Über mich", en: "About Me"},
     download: {de: "Lebenslauf (englisch)", en: "Download CV"},
-    skillsHeading: {de: "Kenntnisse", en: "Skills"},
+    skillsHeading: {de: "Skills", en: "Skills"},
     projectsHeading: {de: "Projekte", en: "Projects"},
     filterAll: {de: "Alle", en: "All"},
     showDetails: {de: "Details anzeigen", en: "show details"},

@@ -1,7 +1,7 @@
 import Heading from "./sub/Heading.tsx";
 const AboutImage = "/about-1.webp";
 import CV from "../../public/CV - TechStack - EN - no Data.pdf";
-import {aboutText, downloadIcon, arrowLeftIcon, professions} from "../assets";
+import {aboutText, downloadIcon, arrowLeftIcon, professions, SHOW_CV_DOWNLOAD} from "../assets";
 import {motion, AnimatePresence} from "framer-motion";
 import {useState} from "react";
 import Profession from "./sub/Profession.tsx";
@@ -52,28 +52,32 @@ export default function About() {
                     </AnimatePresence>
                 </motion.div>
             </div>
-            <motion.a
-                href={CV}
-                download={""}
-                initial="hidden"
-                whileInView="visible"
-                variants={{
-                    hidden: {opacity: 0, y: 100, scale: .5},
-                    visible: {opacity: 1, y: 0, scale: 1, transition: {duration: .4, delay: 0.2}}
-                }}
-                viewport={{once: false}}
-                className={"w-max mt-5 max-sm:mt-2 mr-22 max-sm:mr-0 flex items-center gap-x-2 rounded-full px-3 py-2 " +
-                    "bg-red-600 hover:bg-red-500 font-light text-white transition-colors duration-200"
-                }
-            >
-                <span>{t(ui.download)}</span>
-                <span className={"text-xl"}>{downloadIcon}</span>
-            </motion.a>
-            <span
-                className={"relative bottom-18 right-11 -rotate-90 scale-[2.5] text-yellow-600 dark:text-zinc-600 transition-colors duration-500 max-sm:hidden"}
-            >
-                {arrowLeftIcon}
-            </span>
+            {SHOW_CV_DOWNLOAD && (
+                <>
+                    <motion.a
+                        href={CV}
+                        download={""}
+                        initial="hidden"
+                        whileInView="visible"
+                        variants={{
+                            hidden: {opacity: 0, y: 100, scale: .5},
+                            visible: {opacity: 1, y: 0, scale: 1, transition: {duration: .4, delay: 0.2}}
+                        }}
+                        viewport={{once: false}}
+                        className={"w-max mt-5 max-sm:mt-2 mr-22 max-sm:mr-0 flex items-center gap-x-2 rounded-full px-3 py-2 " +
+                            "bg-red-600 hover:bg-red-500 font-light text-white transition-colors duration-200"
+                        }
+                    >
+                        <span>{t(ui.download)}</span>
+                        <span className={"text-xl"}>{downloadIcon}</span>
+                    </motion.a>
+                    <span
+                        className={"relative bottom-18 right-11 -rotate-90 scale-[2.5] text-yellow-600 dark:text-zinc-600 transition-colors duration-500 max-sm:hidden"}
+                    >
+                        {arrowLeftIcon}
+                    </span>
+                </>
+            )}
             <div
                 className={"mt-20 max-xs:mt-1 max-sm:mt-2 p-10 w-full flex flex-wrap max-sm:flex-col items-center max-sm:items-start justify-between gap-y-2"}>
                 {professions.map((profession, i) => (
