@@ -57,7 +57,7 @@ function App() {
             <Load/>
             <Toggle>
                 <Navbar id={id}/>
-                <div ref={compsRef} className={"h-screen overflow-y-auto overflow-x-hidden scroll-smooth snap-y snap-mandatory no-scrollbar scroll-p-0"}>
+                <div ref={compsRef} className={"h-screen overflow-y-auto overflow-x-hidden scroll-smooth snap-y snap-mandatory max-md:snap-proximity no-scrollbar scroll-p-0"}>
                     {
                         sections.map((section, i) => (
                             <motion.div
@@ -67,7 +67,7 @@ function App() {
                                 initial="hidden"
                                 whileInView="visible"
                                 viewport={{amount: 0.2}}
-                                className={"w-full min-h-screen snap-center"}
+                                className={"w-full min-h-screen snap-start"}
                             >
                                 <Suspense fallback={
                                     <div className="h-full w-full flex items-center justify-center text-yellow-600">
