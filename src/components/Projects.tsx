@@ -12,19 +12,12 @@ export default function Projects() {
     const prevIndex = useRef(0); // does not trigger re-render on change
     const buttonsRef = useRef<(HTMLButtonElement | null)[]>([]);
 
-    const handleClick = () => {
-        if (buttonsRef.current[prevIndex.current]) {
-            animate(buttonsRef.current[prevIndex.current]!, {opacity: .8, scale: 1})
-        }
-        if (buttonsRef.current[index]) {
-            animate(buttonsRef.current[index]!, {opacity: 1, scale: 1.1})
-        }
-    }
-
+    // highlight the active filter button and reset the previously active one
     useEffect(() => {
-        if (buttonsRef.current[index]) {
-            handleClick();
-        }
+        const prev = buttonsRef.current[prevIndex.current];
+        const current = buttonsRef.current[index];
+        if (prev) animate(prev, {opacity: .8, scale: 1});
+        if (current) animate(current, {opacity: 1, scale: 1.1});
         prevIndex.current = index;
     }, [index])
 

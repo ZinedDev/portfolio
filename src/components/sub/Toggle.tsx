@@ -8,33 +8,20 @@ interface ToggleProps {
 }
 
 export default function Toggle({children}: ToggleProps) {
-    const [darkTheme, setDarkTheme] = useState(false);
+    const [darkTheme, setDarkTheme] = useState<boolean>(() => {
+        const savedTheme = localStorage.getItem("darkTheme");
+        if (savedTheme !== null) return JSON.parse(savedTheme);
+        return window.matchMedia("(prefers-color-scheme: dark)").matches;
+    });
     const mainRef = useRef<HTMLElement>(null);
 
-    const applyTheme = (isDark: boolean) => {
-        if (!mainRef.current) return;
-
-        mainRef.current.classList.toggle("dark", isDark);
-        setDarkTheme(isDark);
-        localStorage.setItem("darkTheme", JSON.stringify(isDark));
-    };
-
-    const toggleTheme = () => {
-        applyTheme(!darkTheme);
-    };
-
+    // keep the DOM class and localStorage in sync with the current theme
     useEffect(() => {
-        const savedTheme = localStorage.getItem("darkTheme");
-        const systemTheme = typeof window !== "undefined" && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        mainRef.current?.classList.toggle("dark", darkTheme);
+        localStorage.setItem("darkTheme", JSON.stringify(darkTheme));
+    }, [darkTheme]);
 
-        if (savedTheme === undefined || savedTheme === null) {
-            applyTheme(systemTheme);
-            return;
-        }
-
-        applyTheme(JSON.parse(savedTheme));
-
-    }, []);
+    const toggleTheme = () => setDarkTheme((isDark) => !isDark);
 
     return (
         <main ref={mainRef}>
@@ -44,6 +31,7 @@ export default function Toggle({children}: ToggleProps) {
                     className={"max-w-300 max-xl:w-full mx-auto flex justify-center max-xl:px-22.5 max-sm:pl-20 max-sm:pr-2 overflow-hidden"}>
                     <button
                         onClick={toggleTheme}
+                        aria-label={darkTheme ? "Switch to light mode" : "Switch to dark mode"}
                         className={"fixed right-7 top-1 text-gray-900 hover:text-gray-800 dark:text-yellow-600 dark:hover:text-yellow-500 transition-colors duration-500 z-50"}>
                         <motion.span
                             animate={{scale: darkTheme ? 1 : 0}}

@@ -1,3 +1,4 @@
+/* eslint-disable react-refresh/only-export-components -- data module, fast refresh is irrelevant here */
 import { lazy } from "react";
 
 const Hero = lazy(() => import("../components/Hero.tsx"));

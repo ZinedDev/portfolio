@@ -29,3 +29,10 @@ dist-ssr
 .env
 .env.local
 .env.*.local
+
+# Build analysis output
+bundle-analysis.html
+
+# IDE / assistant files
+*.iml
+.junie
