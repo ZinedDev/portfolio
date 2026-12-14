@@ -154,12 +154,7 @@ export const questions = [
     {
         question: 'Are you open to work?',
         answer:
-            'Yes. My focus right now is building web applications and/or games. That said... I am always open to new collaborations and opportunities if a task connects to my fields of interest.',
-    },
-    {
-        question: 'Do you offer freelance work?',
-        answer:
-        'Yes, I am available for freelance work. Please feel free to reach out, whether your project involves software development or anything else that might fit my skillset.',
+            'Yes. I am looking for a position as a junior developer, ideally in web, app or game development. Roles that combine software development with my background in education interest me as well.',
     },
     {
         question: 'What is your experience level concerning web development?',
