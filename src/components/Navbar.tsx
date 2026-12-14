@@ -1,8 +1,8 @@
 import {navbarData, copyRightIcon} from "../assets";
-import {useLanguage} from "../i18n/language.ts";
+import {fadeClasses, useLanguage} from "../i18n/language.ts";
 
 export default function Navbar({id}: { id: string }) {
-    const {t} = useLanguage();
+    const {t, fading} = useLanguage();
     return (
         <div
             className={"w-17.5 h-full fixed left-0 top-0 flex flex-col justify-between border-r-2 bg-amber-100 dark:bg-zinc-700 border-yellow-600 transition-colors duration-500 px-4 py-10 max-xl:py-6 z-10 shadow-2xl"}>
@@ -10,7 +10,7 @@ export default function Navbar({id}: { id: string }) {
                 <span className="text-center text-xl font-semiboldbold text-red-600 dark:text-red-500 transition-colors duration-500">D.</span>
                 <span className="text-center block rotate-90 origin-bottom text-[12px] font-semibold dark:text-gray-200 transition-colors duration-500">Waßmuth</span>
             </a>
-            <div className={"flex flex-col gap-y-2 max-xl:gap-y-1 max-sm:gap-y-0"}>
+            <div className={`flex flex-col gap-y-2 max-xl:gap-y-1 max-sm:gap-y-0 ${fadeClasses(fading)}`}>
                 {navbarData.map((data, i) => (
                     <a key={i} href={`/#${data.id}`} className={"group flex flex-col items-center gap-y-2"}>
                         <span className={`text-2xl group-hover:scale-125 max-xl:group-hover:scale-115 max-xs:group-hover:scale-100 transition-all

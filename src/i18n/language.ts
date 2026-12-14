@@ -6,11 +6,18 @@ export type Localized = Record<Language, string>;
 type LanguageContextValue = {
     language: Language;
     setLanguage: (language: Language) => void;
+    // true while the page fades out before the language changes
+    fading: boolean;
 };
+
+// classes for content that should fade softly when the language changes
+export const fadeClasses = (fading: boolean) =>
+    `transition-opacity duration-200 ease-in-out motion-reduce:transition-none ${fading ? "opacity-0" : "opacity-100"}`;
 
 export const LanguageContext = createContext<LanguageContextValue>({
     language: "en",
     setLanguage: () => {},
+    fading: false,
 });
 
 const STORAGE_KEY = "language";

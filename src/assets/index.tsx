@@ -127,10 +127,12 @@ export const arrowLeftIcon = <ArrowLeftSFillIcon />
 export const aboutText: Localized = {
     en: "Well, hello there!? \n" +
         "I am Deniz... thank you for visiting! \n\n" +
-        "Hover over (desktop) / tap (mobile) the icons at the bottom to check out my experiences, skills and interests and learn what I am about.",
+        "Below you will find four icons about my experiences, skills and interests. " +
+        "On a desktop, simply hover over them with your mouse. On a phone, just tap them.",
     de: "Hallo und herzlich willkommen! \n" +
         "Ich bin Deniz, schön, dass du vorbeischaust! \n\n" +
-        "Fahr mit der Maus über die Symbole unten (Desktop) / tippe sie an (mobil), um mehr über meine Erfahrungen, Fähigkeiten und Interessen zu erfahren.",
+        "Unten findest du vier Symbole zu meinen Erfahrungen, Fähigkeiten und Interessen. " +
+        "Am Desktop fährst du einfach mit der Maus darüber, auf dem Handy tippst du sie an.",
 }
 
 // CV download in the About section: hidden for now, file and button code are kept
@@ -230,7 +232,7 @@ export const questions: {question: Localized; answer: Localized}[] = [
         question: {en: 'Are you open to work?', de: 'Bist du offen für eine neue Stelle?'},
         answer: {
             en: 'Yes. I am looking for a position as a junior developer, ideally in web, app or game development. Roles that combine software development with my background in education interest me as well.',
-            de: 'Ja. Ich suche eine Stelle als Junior-Entwickler, am liebsten in der Web-, App- oder Spieleentwicklung. Spannend finde ich auch Stellen, die Softwareentwicklung mit meinem pädagogischen Hintergrund verbinden.',
+            de: 'Ja. Ich suche eine Stelle als Junior Developer, am liebsten in der Web-, App- oder Spieleentwicklung. Spannend finde ich auch Stellen, die Softwareentwicklung mit meinem pädagogischen Hintergrund verbinden.',
         },
     },
     {

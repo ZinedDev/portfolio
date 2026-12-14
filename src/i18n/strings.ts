@@ -3,16 +3,16 @@ import type {Localized} from "./language.ts";
 // UI texts that are not part of the content data in assets/index.tsx
 export const ui = {
     pageTitle: {
-        de: "Deniz Waßmuth | Junior-Entwickler (Java, React, Unreal Engine)",
+        de: "Deniz Waßmuth | Junior Developer (Java, React, Unreal Engine)",
         en: "Deniz Waßmuth | Junior Developer (Java, React, Unreal Engine)",
     },
     pageDescription: {
-        de: "Portfolio von Deniz Waßmuth, Junior-Entwickler aus Hamburg: Full-Stack-Web-Apps mit Java, Spring und React sowie Spiele mit Unreal Engine und C++.",
+        de: "Portfolio von Deniz Waßmuth, Junior Developer aus Hamburg: Full-Stack-Web-Apps mit Java, Spring und React sowie Spiele mit Unreal Engine und C++.",
         en: "Portfolio of Deniz Waßmuth, junior developer from Hamburg: full stack web apps with Java, Spring and React, and games with Unreal Engine and C++.",
     },
     loading: {de: "Lädt …", en: "Loading..."},
     heroRole: {
-        de: "Junior-Entwickler · Java & React · Unreal Engine & C++",
+        de: "Junior Developer · Java & React · Unreal Engine & C++",
         en: "Junior Developer · Java & React · Unreal Engine & C++",
     },
     heroLocation: {de: "Hamburg, Deutschland", en: "Hamburg, Germany"},
@@ -26,8 +26,8 @@ export const ui = {
     screenshotOf: {de: "Screenshot von", en: "Screenshot of"},
     contactHeading: {de: "Kontakt", en: "Get in touch!"},
     contactIntro: {
-        de: "Ich freue mich, von dir zu hören. Am schnellsten erreichst du mich per E-Mail oder über LinkedIn.",
-        en: "I am happy to hear from you. The quickest way to reach me is by e-mail or on LinkedIn.",
+        de: "Am besten erreichst du mich per E-Mail.",
+        en: "The best way to reach me is by e-mail.",
     },
     questionsHeading: {de: "Fragen & Antworten", en: "Questions & Answers"},
     legalNav: {de: "Rechtliches", en: "Legal"},

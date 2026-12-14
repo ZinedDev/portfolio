@@ -5,12 +5,12 @@ import Toggle from "./components/sub/Toggle.tsx";
 import Load from "./components/sub/Load.tsx";
 import {motion} from "framer-motion";
 import {sections} from "./assets/Sections.tsx";
-import {useLanguage} from "./i18n/language.ts";
+import {fadeClasses, useLanguage} from "./i18n/language.ts";
 import {ui} from "./i18n/strings.ts";
 
 function App() {
 
-    const {t} = useLanguage();
+    const {t, fading} = useLanguage();
 
     const [id, setId] = useState("home");
     const compsRef = useRef<HTMLDivElement>(null);
@@ -61,7 +61,7 @@ function App() {
             <Load/>
             <Toggle>
                 <Navbar id={id}/>
-                <div ref={compsRef} className={"h-screen overflow-y-auto overflow-x-hidden scroll-smooth snap-y snap-mandatory max-md:snap-proximity no-scrollbar scroll-p-0"}>
+                <div ref={compsRef} className={`h-screen overflow-y-auto overflow-x-hidden scroll-smooth snap-y snap-mandatory max-md:snap-proximity no-scrollbar scroll-p-0 ${fadeClasses(fading)}`}>
                     {
                         sections.map((section, i) => (
                             <motion.div
