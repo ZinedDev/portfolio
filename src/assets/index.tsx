@@ -31,6 +31,30 @@ export const heroIcons = [
     },
 ]
 
+// Contact
+import MailLineIcon from 'remixicon-react/MailLineIcon'
+
+export const contactLinks = [
+    {
+        label: 'E-Mail',
+        text: 'deniz.wassmuth@gmail.com',
+        href: 'mailto:deniz.wassmuth@gmail.com',
+        icon: <MailLineIcon />,
+    },
+    {
+        label: 'LinkedIn',
+        text: 'linkedin.com/in/denizwassmuth',
+        href: 'https://linkedin.com/in/denizwassmuth',
+        icon: <LinkedinLineIcon />,
+    },
+    {
+        label: 'GitHub',
+        text: 'github.com/zineddev',
+        href: 'https://github.com/zineddev',
+        icon: <GithubLineIcon />,
+    },
+]
+
 // About Me
 import WindowLineIcon from "remixicon-react/WindowLineIcon";
 import GamepadLineIcon from "remixicon-react/GamepadLineIcon";
