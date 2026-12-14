@@ -7,23 +7,7 @@ export default function Contact() {
     return (
         <div className={"min-h-screen flex flex-col items-center justify-center"}>
             <Heading text={"Get in touch!"}/>
-            <div className={"w-full h-full flex max-lg:flex-col items-center justify-center gap-x-20 max-sm:gap-x-0 gap-y-12"}>
-                <motion.div
-                    initial={{opacity: 0, x: -50}}
-                    whileInView={{opacity: 1, x: 0}}
-                    transition={{duration: .5, type: "spring", stiffness: 50}}
-                    viewport={{once: false}}
-                    className={"max-sm:hidden scale-125"}
-                >
-                    <img
-                        src={"/contact-1.webp"}
-                        alt=""
-                        loading="lazy"
-                        width={400}
-                        height={400}
-                        className={"w-100 rounded-md opacity-80"}
-                    />
-                </motion.div>
+            <div className={"w-full h-full flex items-center justify-center"}>
                 <motion.div
                     initial={{opacity: 0, y: 50}}
                     whileInView={{opacity: 1, y: 0}}

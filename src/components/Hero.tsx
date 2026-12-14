@@ -1,51 +1,12 @@
-const HeroImage = "/portfolio-3.webp";
 import {heroIcons} from "../assets";
-import {useMotionValue, useTransform, motion, useSpring} from "framer-motion";
+import {motion} from "framer-motion";
 import type {Variants} from "framer-motion";
-import React, {useState} from "react";
+import {useState} from "react";
 
 
 export default function Hero() {
 
-    const [windowOffset, setWindowOffset] = useState({
-        innerWidth: typeof window !== "undefined" ? window.innerWidth : 0,
-        innerHeight: typeof window !== "undefined" ? window.innerHeight : 0
-    });
-    const [mouseMove, setMouseMove] = useState(false); // did the mouse move?
     const [buttonHover, setButtonHover] = useState(false);
-
-    // Initialize x and y at the center of the screen
-    const x = useMotionValue(windowOffset.innerWidth / 2);
-    const y = useMotionValue(windowOffset.innerHeight / 2);
-
-    const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
-        const {clientX, clientY} = e;
-        x.set(clientX)
-        y.set(clientY)
-
-        //console.log(x.get(), y.get())
-    }
-
-    const handleMouseEnter = () => {
-        setWindowOffset({innerWidth: window.innerWidth, innerHeight: window.innerHeight})
-        setMouseMove(true)
-    }
-
-    const handleMouseLeave = () => {
-        x.set(windowOffset.innerWidth / 2);
-        y.set(windowOffset.innerHeight / 2);
-        setMouseMove(false)
-    }
-
-    const {innerWidth, innerHeight} = windowOffset;
-
-    // make the value change of x and y behave like a spring (stiffness = quickness, damping = friction applied to the motion)
-    const xSpring = useSpring(x, {stiffness: 100, damping: 10})
-    const ySpring = useSpring(y, {stiffness: 100, damping: 10})
-
-    // when mouse moves on x, rotate the image on y, when mouse moves on y, rotate the image on x
-    const rotateY = useTransform(xSpring, [0, innerWidth], [25, -25])
-    const rotateX = useTransform(ySpring, [0, innerHeight], [-25, 25])
 
     const variants: Variants = {
         visible: (i: number) => ({
@@ -65,12 +26,7 @@ export default function Hero() {
     }
 
     return (
-        <div
-            className={"min-h-screen flex flex-col items-center justify-center"}
-            onMouseMove={handleMouseMove}
-            onMouseEnter={handleMouseEnter}
-            onMouseLeave={handleMouseLeave}
-        >
+        <div className={"min-h-screen flex flex-col items-center justify-center"}>
             <div>
                 <motion.div
                     initial="hidden"
@@ -79,25 +35,10 @@ export default function Hero() {
                     transition={{duration: 0.4, delay: 0.2, type: "spring", stiffness: 100}}
                     viewport={{once: false}}
                     className={"flex flex-col items-center justify-center gap-y-3 font-light capitalize"}>
-                    <motion.div
-                        className="flex items-center justify-center"
-                        style={{
-                            //perspective: "1200px",
-                            rotateX: mouseMove ? rotateX : 0,
-                            rotateY: mouseMove ? rotateY : 0,
-                            transition: mouseMove ? "0.1s" : "1s",
-                            //transformStyle: "preserve-3d" // 3. Enhances 3D rendering
-                        }}
-                    >
-                        <img
-                            src={HeroImage}
-                            alt="Illustration of a developer workspace with code, games and apps"
-                            width={400}
-                            height={400}
-                            className={"relative h-auto w-150 max-sm:w-80 border-yellow-600"}
-                        />
+                    <div className={"relative flex items-center justify-center"}>
                         <motion.span
-                            className={"absolute text-3xl font-semibold text-red-500"}
+                            aria-hidden="true"
+                            className={"absolute text-3xl font-semibold text-red-500 pointer-events-none"}
                             initial={{scale: 0}}
                             animate={{
                                 opacity: buttonHover ? 0 : 1,
@@ -108,11 +49,11 @@ export default function Hero() {
                         >
                             Hi
                         </motion.span>
-                    </motion.div>
-                    <h1 className={"mt-4 text-center text-3xl max-sm:text-2xl font-semibold tracking-wider text-gray-700 dark:text-white transition-colors duration-500"}>
-                        Deniz Waßmuth
-                    </h1>
-                    <p className={"text-center text-lg max-sm:text-base tracking-wide text-gray-600 dark:text-gray-300 normal-case transition-colors duration-500"}>
+                        <h1 className={"text-center text-5xl max-sm:text-3xl font-semibold tracking-wider text-gray-700 dark:text-white transition-colors duration-500"}>
+                            Deniz Waßmuth
+                        </h1>
+                    </div>
+                    <p className={"text-center text-xl max-sm:text-base tracking-wide text-gray-600 dark:text-gray-300 normal-case transition-colors duration-500"}>
                         Junior Developer · Java &amp; React · Unreal Engine &amp; C++
                     </p>
                     <p className={"text-center text-sm tracking-wide text-gray-500 dark:text-gray-400 normal-case transition-colors duration-500"}>
