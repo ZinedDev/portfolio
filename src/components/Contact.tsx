@@ -96,8 +96,9 @@ export default function Contact() {
                 className={"max-sm:hidden scale-125"}
                 >
                     <img
-                        src={"/contact-1.png"}
-                        alt={"Contact Image"}
+                        src={"/contact-1.webp"}
+                        alt=""
+                        loading="lazy"
                         width={400}
                         height={400}
                         className={"w-100 rounded-md opacity-80"}

@@ -26,7 +26,8 @@ export default function Project({data, index}: ProjectProps) {
         className={"relative w-87.5 max-sm:w-full h-max cursor-pointer"}>
       <img
           src={data.url}
-          alt="Project Image"
+          alt={`Screenshot of ${data.name}`}
+          loading="lazy"
           width={data.width}
           height={data.height}
           className={"rounded-lg opacity-80 border border-yellow-600"}

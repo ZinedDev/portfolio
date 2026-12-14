@@ -1,5 +1,5 @@
 import Heading from "./sub/Heading.tsx";
-import AboutImage from "../../public/about-1.png";
+const AboutImage = "/about-1.webp";
 import CV from "../../public/CV - TechStack - EN - no Data.pdf";
 import {aboutText, downloadIcon, arrowLeftIcon, professions} from "../assets";
 import {motion, AnimatePresence} from "framer-motion";
@@ -21,6 +21,7 @@ export default function About() {
                     viewport={{once: false}}
                     src={AboutImage}
                     alt="About Me"
+                    loading="lazy"
                     width={400}
                     height={400}
                     className={"relative w-100 max-lg:w-50 max-md:w-25 max-sm:w-12.5 max-xs:w-7.5 max-sm:hidden"}

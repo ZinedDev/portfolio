@@ -118,7 +118,7 @@ export const projectsData = [
     {
         name: 'zineddev.com',
         desc: 'A personal portfolio website showcasing my work and skills.',
-        url: '/portfolio-2.png',
+        url: '/portfolio-2.webp',
         width: '400',
         height: '400',
         tech: ['TS', 'HTML', 'CSS', 'Tailwind', 'React', 'Vite', 'Motion'],
@@ -126,7 +126,7 @@ export const projectsData = [
     {
         name: 'RodaAppi - work in progress',
         desc: 'A web application for browsing and posting capoeira events.',
-        url: '/work-in-progress-1.png',
+        url: '/work-in-progress-1.webp',
         width: '400',
         height: '400',
         tech: ['Java', 'TS', 'HTML', 'CSS', 'Tailwind', 'React', 'Vite', 'Motion', 'RestAPI', 'Spring', 'MongoDB'],

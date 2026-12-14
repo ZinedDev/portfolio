@@ -1,4 +1,4 @@
-import HeroImage from "../../public/portfolio-3.png";
+const HeroImage = "/portfolio-3.webp";
 import {heroIcons} from "../assets";
 import {useMotionValue, useTransform, motion, useSpring} from "framer-motion";
 import type {Variants} from "framer-motion";
