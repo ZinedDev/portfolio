@@ -15,9 +15,9 @@ export const heroIcons = [
     // <YoutubeLineIcon />,
 
     {
-        id: '#contact',
+        id: 'mailto:deniz.wassmuth@gmail.com',
         icon: <AtIcon />,
-        label: 'Contact',
+        label: 'E-Mail',
     },
     {
         id: 'https://github.com/zineddev',
@@ -151,15 +151,6 @@ export type ProjectData = {
 
 export const projectsData: ProjectData[] = [
     {
-        name: 'Elbinsel Kunst- und Ateliertage',
-        desc: 'Information website for an art festival in Hamburg-Wilhelmsburg: program, artists and venues, filterable by neighborhood and location. Static site without a backend, hosted on Vercel.',
-        url: '/project-ateliertage.webp',
-        width: '1200',
-        height: '800',
-        tech: ['TS', 'Tailwind', 'React', 'Vite', 'Motion'],
-        link: {href: 'https://www.kunstundateliertage.de', label: 'Visit website'},
-    },
-    {
         name: 'Portfolio',
         desc: 'This website. Built with React and TypeScript, animated with Motion and styled with Tailwind CSS.',
         url: '/project-portfolio.webp',
@@ -167,6 +158,15 @@ export const projectsData: ProjectData[] = [
         height: '800',
         tech: ['TS', 'Tailwind', 'React', 'Vite', 'Motion'],
         link: {href: 'https://github.com/ZinedDev/portfolio', label: 'Code on GitHub'},
+    },
+    {
+        name: 'Elbinsel Kunst- und Ateliertage',
+        desc: 'Information website for an art festival in Hamburg-Wilhelmsburg: program, artists and venues, filterable by neighborhood and location. Static site without a backend, hosted on Vercel.',
+        url: '/project-ateliertage.webp',
+        width: '1200',
+        height: '800',
+        tech: ['TS', 'Tailwind', 'React', 'Vite', 'Motion'],
+        link: {href: 'https://www.kunstundateliertage.de', label: 'Visit website'},
     },
     {
         name: 'RodaAppi (work in progress)',
