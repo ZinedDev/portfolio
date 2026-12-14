@@ -138,40 +138,48 @@ export const techStack = [
 
 
 // Projects
-export const projectsData = [
+export type ProjectData = {
+    name: string;
+    desc: string;
+    url: string;
+    width: string;
+    height: string;
+    tech: string[];
+    // optional external link, opened in a new tab
+    link?: {href: string; label: string};
+}
+
+export const projectsData: ProjectData[] = [
     {
-        name: 'zineddev.com',
-        desc: 'A personal portfolio website showcasing my work and skills.',
-        url: '/portfolio-2.webp',
-        width: '400',
-        height: '400',
-        tech: ['TS', 'HTML', 'CSS', 'Tailwind', 'React', 'Vite', 'Motion'],
+        name: 'Elbinsel Kunst- und Ateliertage',
+        desc: 'Information website for an art festival in Hamburg-Wilhelmsburg: program, artists and venues, filterable by neighborhood and location. Static site without a backend, hosted on Vercel.',
+        url: '/project-ateliertage.webp',
+        width: '1200',
+        height: '800',
+        tech: ['TS', 'Tailwind', 'React', 'Vite', 'Motion'],
+        link: {href: 'https://www.kunstundateliertage.de', label: 'Visit website'},
     },
     {
-        name: 'RodaAppi - work in progress',
-        desc: 'A web application for browsing and posting capoeira events.',
-        url: '/work-in-progress-1.webp',
-        width: '400',
-        height: '400',
-        tech: ['Java', 'TS', 'HTML', 'CSS', 'Tailwind', 'React', 'Vite', 'Motion', 'RestAPI', 'Spring', 'MongoDB'],
+        name: 'Portfolio',
+        desc: 'This website. Built with React and TypeScript, animated with Motion and styled with Tailwind CSS.',
+        url: '/project-portfolio.webp',
+        width: '1200',
+        height: '800',
+        tech: ['TS', 'Tailwind', 'React', 'Vite', 'Motion'],
+        link: {href: 'https://github.com/ZinedDev/portfolio', label: 'Code on GitHub'},
+    },
+    {
+        name: 'RodaAppi (work in progress)',
+        desc: 'Full stack web app for finding capoeira rodas and workshops by place and date. Spring Boot REST API with MongoDB and Google login, React frontend.',
+        url: '/project-rodaappi.webp',
+        width: '1200',
+        height: '800',
+        tech: ['Java', 'Spring', 'MongoDB', 'TS', 'React', 'Vite'],
     },
 ]
 
-export const projectsButton = [
-    'All',
-    'UE',
-    'C++',
-    'Java',
-    'TS',
-    'HTML',
-    'CSS',
-    'Tailwind',
-    'React',
-    'Vite',
-    'Motion',
-    'Spring',
-    'MongoDB',
-]
+// filter buttons: "All" plus every technology that at least one project uses
+export const projectsButton = ['All', ...new Set(projectsData.flatMap((project) => project.tech))]
 
 // Q & A
 export const questions = [
