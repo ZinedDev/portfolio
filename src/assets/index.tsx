@@ -226,7 +226,9 @@ export const projectsData: ProjectData[] = [
 // filter buttons: "All" plus every technology that at least one project uses
 export const projectsButton = ['All', ...new Set(projectsData.flatMap((project) => project.tech))]
 
-// Q & A
+// Q & A: section hidden for now (texts kept)
+export const SHOW_QUESTIONS = false
+
 export const questions: {question: Localized; answer: Localized}[] = [
     {
         question: {en: 'Are you open to work?', de: 'Bist du offen für eine neue Stelle?'},
@@ -307,7 +309,7 @@ export const navbarData = [
         name: {de: 'Fragen', en: 'Questions'},
         icon: <QuestionAnswerLineIcon />,
     },
-]
+].filter((item) => SHOW_QUESTIONS || item.id !== 'questions')
 
 // Toggle
 import MoonFoggyFillIcon from 'remixicon-react/MoonFoggyFillIcon'

@@ -1,10 +1,8 @@
 import {useEffect, useRef, useState} from "react";
 import type {ReactNode} from "react";
-import {initialLanguage, LanguageContext, saveLanguage} from "./language.ts";
+import {FADE_OUT_MS, initialLanguage, LanguageContext, saveLanguage} from "./language.ts";
 import type {Language} from "./language.ts";
 import {ui} from "./strings.ts";
-
-const FADE_MS = 200;
 
 export default function LanguageProvider({children}: { children: ReactNode }) {
     const [language, setLanguage] = useState<Language>(initialLanguage);
@@ -33,7 +31,7 @@ export default function LanguageProvider({children}: { children: ReactNode }) {
         timer.current = window.setTimeout(() => {
             setLanguage(next);
             setFading(false);
-        }, FADE_MS);
+        }, FADE_OUT_MS);
     };
 
     return (

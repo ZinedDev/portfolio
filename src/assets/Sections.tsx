@@ -1,5 +1,6 @@
 /* eslint-disable react-refresh/only-export-components -- data module, fast refresh is irrelevant here */
 import { lazy } from "react";
+import {SHOW_QUESTIONS} from "./index.tsx";
 
 const Hero = lazy(() => import("../components/Hero.tsx"));
 const About = lazy(() => import("../components/About.tsx"));
@@ -29,8 +30,9 @@ export const sections = [
         id: "contact",
         component: <Contact/>
     },
-    {
+    // Q&A section: hidden for now, see SHOW_QUESTIONS in assets/index.tsx
+    ...(SHOW_QUESTIONS ? [{
         id: "questions",
         component: <Questions/>
-    }
+    }] : []),
 ];

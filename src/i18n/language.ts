@@ -11,8 +11,10 @@ type LanguageContextValue = {
 };
 
 // classes for content that should fade softly when the language changes
+// fade out quickly, fade back in a bit slower so the switch feels soft
+export const FADE_OUT_MS = 300;
 export const fadeClasses = (fading: boolean) =>
-    `transition-opacity duration-200 ease-in-out motion-reduce:transition-none ${fading ? "opacity-0" : "opacity-100"}`;
+    `transition-opacity motion-reduce:transition-none ${fading ? "opacity-0 duration-300 ease-in" : "opacity-100 duration-500 ease-out"}`;
 
 export const LanguageContext = createContext<LanguageContextValue>({
     language: "en",
