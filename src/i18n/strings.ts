@@ -3,17 +3,17 @@ import type {Localized} from "./language.ts";
 // UI texts that are not part of the content data in assets/index.tsx
 export const ui = {
     pageTitle: {
-        de: "Deniz Waßmuth | Junior Developer (Java, React, Unreal Engine)",
-        en: "Deniz Waßmuth | Junior Developer (Java, React, Unreal Engine)",
+        de: "Deniz Waßmuth | Junior Full Stack Developer",
+        en: "Deniz Waßmuth | Junior Full Stack Developer",
     },
     pageDescription: {
-        de: "Portfolio von Deniz Waßmuth, Junior Developer aus Hamburg: Full-Stack-Web-Apps mit Java, Spring und React sowie Spiele mit Unreal Engine und C++.",
-        en: "Portfolio of Deniz Waßmuth, junior developer from Hamburg: full stack web apps with Java, Spring and React, and games with Unreal Engine and C++.",
+        de: "Portfolio von Deniz Waßmuth, Junior Full Stack Developer aus Hamburg: Web-Apps mit Java, Spring und React sowie Spiele mit Unreal Engine und C++.",
+        en: "Portfolio of Deniz Waßmuth, junior full stack developer from Hamburg: web apps with Java, Spring and React, and games with Unreal Engine and C++.",
     },
     loading: {de: "Lädt …", en: "Loading..."},
     heroRole: {
-        de: "Junior Developer · Java & React · Unreal Engine & C++",
-        en: "Junior Developer · Java & React · Unreal Engine & C++",
+        de: "Junior Full Stack Developer · Java & React · Unreal Engine & C++",
+        en: "Junior Full Stack Developer · Java & React · Unreal Engine & C++",
     },
     heroLocation: {de: "Hamburg, Deutschland", en: "Hamburg, Germany"},
     talkToMe: {de: "Kontakt", en: "Talk to me"},

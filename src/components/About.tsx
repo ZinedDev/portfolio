@@ -1,7 +1,6 @@
 import Heading from "./sub/Heading.tsx";
 const AboutImage = "/about-1.webp";
-import CV from "../../public/CV - TechStack - EN - no Data.pdf";
-import {aboutText, downloadIcon, arrowLeftIcon, professions, SHOW_CV_DOWNLOAD} from "../assets";
+import {aboutText, downloadIcon, arrowLeftIcon, professions, SHOW_CV_DOWNLOAD, CV_FILE} from "../assets";
 import {motion, AnimatePresence} from "framer-motion";
 import {useState} from "react";
 import Profession from "./sub/Profession.tsx";
@@ -55,7 +54,7 @@ export default function About() {
             {SHOW_CV_DOWNLOAD && (
                 <>
                     <motion.a
-                        href={CV}
+                        href={CV_FILE}
                         download={""}
                         initial="hidden"
                         whileInView="visible"

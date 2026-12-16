@@ -69,10 +69,10 @@ export const professions: {title: Localized; icon: ReactElement; text: Localized
         icon: <GamepadLineIcon />,
         text: {
             en: 'In late 2020 I started teaching myself programming alongside my job, with a focus on making games. ' +
-                'Since then I have been learning C++ and Unreal Engine through working on personal projects. At this stage I feel comfortable programming and implementing gameplay mechanics as well as creating VFXs with Niagara. ' +
+                'For a long time I worked mainly with C++ and Unreal Engine on my own game projects. I feel comfortable programming gameplay mechanics and working with Blueprints, Niagara effects, materials and Animation Blueprints. ' +
                 'Currently I am expanding my knowledge on profiling and performance optimization. There is a small game in the works, and I am excited to share it with you soon!',
             de: 'Ende 2020 habe ich angefangen, mir nebenberuflich das Programmieren beizubringen, mit Fokus auf Spieleentwicklung. ' +
-                'Seitdem lerne ich C++ und die Unreal Engine anhand eigener Projekte. Inzwischen programmiere ich sicher Gameplay-Mechaniken und erstelle visuelle Effekte mit Niagara. ' +
+                'Lange habe ich vor allem mit C++ und der Unreal Engine an eigenen Spieleprojekten gearbeitet. Ich programmiere sicher Gameplay-Mechaniken und arbeite mit Blueprints, Niagara-Effekten, Materials und Animation Blueprints. ' +
                 'Aktuell vertiefe ich mein Wissen in Profiling und Performance-Optimierung. Ein kleines Spiel ist in Arbeit, und ich freue mich darauf, es bald zu zeigen!',
         },
     },
@@ -80,11 +80,13 @@ export const professions: {title: Localized; icon: ReactElement; text: Localized
         title: {de: 'Webentwicklung', en: 'Web Dev'},
         icon: <WindowLineIcon />,
         text: {
-            en: 'From 2025 - 2026 I participated in a 4 month intensive bootcamp at neueFische GmbH, receiving a certificate in Full Stack Java Development. ' +
-                'What started as a side quest to delve deeper into Software Development has come to be a motivating main focus. Creating this website was a lot of fun and is a testament to my dedication to grow as a developer. ' +
+            en: 'At the end of 2025 I shifted my focus towards web and app development. ' +
+                'From December 2025 to March 2026 I completed the "Java Developer" training at neuefische GmbH (online, 540 hours of hands-on programming) and received a certificate. ' +
+                'Creating this website was a lot of fun and is a testament to my dedication to grow as a developer. ' +
                 'I am currently working on several other personal projects, which will soon be presented on this website.',
-            de: 'Von 2025 bis 2026 habe ich ein viermonatiges Intensiv-Bootcamp bei der neueFische GmbH besucht und mit einem Zertifikat in Full Stack Java Development abgeschlossen. ' +
-                'Was als Nebenprojekt begann, um tiefer in die Softwareentwicklung einzusteigen, ist zu meinem Hauptfokus geworden. Diese Website zu bauen hat viel Spaß gemacht und zeigt, wie ernst es mir damit ist, mich als Entwickler weiterzuentwickeln. ' +
+            de: 'Ende 2025 habe ich meinen Schwerpunkt auf Web- und App-Entwicklung verlegt. ' +
+                'Von Dezember 2025 bis März 2026 habe ich die Weiterbildung „Java Developer“ bei der neuefische GmbH absolviert (online, 540 Stunden Programmierpraxis) und mit einem Zertifikat abgeschlossen. ' +
+                'Diese Website zu bauen hat viel Spaß gemacht und zeigt, wie ernst es mir damit ist, mich als Entwickler weiterzuentwickeln. ' +
                 'Zurzeit arbeite ich an weiteren eigenen Projekten, die bald hier zu sehen sein werden.',
         },
     },
@@ -92,27 +94,25 @@ export const professions: {title: Localized; icon: ReactElement; text: Localized
         title: {de: 'Sonderpädagogik', en: 'Special Education'},
         icon: <ClipboardLineIcon />,
         text: {
-            en: 'I received my Masters degree in Special Education from the University of Hamburg in 2019. ' +
-                'My studies focused on children with difficulties in learning and social development. ' +
-                'From 2007 till 2023 I worked in various types of social work related professional fields: Assisting bodily and/or mentally disabled people, ' +
-                'teaching, educating and coaching of pre-schoolers to 10 graders, inside and outside the school system, providing support and consultation in protectories etc.',
-            de: '2019 habe ich meinen Master in Sonderpädagogik an der Universität Hamburg abgeschlossen. ' +
-                'Mein Schwerpunkt lag auf Kindern mit Schwierigkeiten im Lernen und in der sozialen Entwicklung. ' +
-                'Von 2007 bis 2023 habe ich in verschiedenen sozialen und pädagogischen Berufsfeldern gearbeitet: als Assistenz für Menschen mit körperlichen und/oder geistigen Behinderungen, ' +
-                'beim Unterrichten, Erziehen und Coachen von Kindern vom Vorschulalter bis zur 10. Klasse, innerhalb und außerhalb der Schule, sowie in der Unterstützung und Beratung in Einrichtungen der Jugendhilfe.',
+            en: 'In 2019 I completed my Master of Education in special education at the University of Hamburg, with a focus on learning support and sports as my subject. ' +
+                'From 2006 to 2022 I worked in education and social care: as a teacher at schools in Berlin and Hamburg, ' +
+                'as a personal assistant for people with disabilities, and in educational care and group leadership at several social institutions.',
+            de: '2019 habe ich meinen Master of Education im Lehramt Sonderpädagogik an der Universität Hamburg abgeschlossen, mit dem Förderschwerpunkt Lernen und dem Fach Sport. ' +
+                'Von 2006 bis 2022 habe ich in pädagogischen und sozialen Berufen gearbeitet: als Lehrkraft an Schulen in Berlin und Hamburg, ' +
+                'als persönlicher Assistent für Menschen mit Behinderung sowie in der pädagogischen Betreuung und Gruppenleitung in verschiedenen sozialen Einrichtungen.',
         },
     },
     {
         title: {de: 'Trainer', en: 'Trainer'},
         icon: <RunLineIcon />,
         text: {
-            en: 'In addition and parallel to my studies in Special needs education, I studied Sports at the University of Hamburg. ' +
-                'Since 2007 I have continuously been practicing Capoeira and engage in various activities surrounding fitness and rehabilitation. ' +
-                'I started giving Capoeira lessons as well as other movement related classes around 2010 and still do so today. ' +
-                'My experience in teaching and coaching is based on working with children and adults of all ages.',
-            de: 'Parallel zu meinem Studium der Sonderpädagogik habe ich an der Universität Hamburg Sport studiert. ' +
-                'Seit 2007 trainiere ich durchgehend Capoeira und beschäftige mich mit Fitness und Rehabilitation. ' +
-                'Um 2010 habe ich angefangen, Capoeira und andere Bewegungskurse zu geben, und mache das bis heute. ' +
+            en: 'Sports was one of my subjects in my teacher training at the University of Hamburg. ' +
+                'Since 2018 I have been a capoeira trainer at Capoeira Angola Hamburg Süd e.V. ' +
+                'I also enjoy fitness and movement for rehabilitation. ' +
+                'My experience in teaching and coaching comes from working with children and adults of all ages.',
+            de: 'Sport war eines meiner Fächer im Lehramtsstudium an der Universität Hamburg. ' +
+                'Seit 2018 bin ich Capoeira-Trainer bei Capoeira Angola Hamburg Süd e.V. ' +
+                'Außerdem beschäftige ich mich mit Fitness und Bewegung für die Rehabilitation. ' +
                 'Meine Erfahrung als Trainer und Coach stammt aus der Arbeit mit Kindern und Erwachsenen jeden Alters.',
         },
     },
@@ -135,8 +135,11 @@ export const aboutText: Localized = {
         "Am Desktop fährst du einfach mit der Maus darüber, auf dem Handy tippst du sie an.",
 }
 
-// CV download in the About section: hidden for now, file and button code are kept
+// CV download in the About section: hidden for now, button code is kept.
+// The old CV (outdated data) was moved to archive/; put an updated PDF into
+// public/ under this name before turning the button back on.
 export const SHOW_CV_DOWNLOAD = false
+export const CV_FILE = '/cv-deniz-wassmuth.pdf'
 // End of About Me
 
 // Skills: SVGs extracted once from the tech-stack-icons package (the package itself bundles 690+ icons, ~8.7 MB)
@@ -158,10 +161,9 @@ export const techStack = [
     {name: 'React', icon: skillIcon('react')},
     {name: 'Vite JS', icon: skillIcon('vitejs')},
     {name: 'Motion', icon: skillIcon('motion')},
-    {name: 'OpenAI', icon: skillIcon('openai')},
-    {name: 'Github', icon: skillIcon('github')},
-    {name: 'Copilot Github', icon: skillIcon('copilotgithub')},
-    {name: 'Sonar Qube', icon: skillIcon('sonarqube')},
+    {name: 'Claude', icon: skillIcon('claude')},
+    {name: 'GitHub', icon: skillIcon('github')},
+    {name: 'SonarQube', icon: skillIcon('sonarqube')},
     {name: 'MongoDB', icon: skillIcon('mongodb')},
     {name: 'Postman', icon: skillIcon('postman')},
     {name: 'NPM', icon: skillIcon('npm')},
@@ -187,8 +189,8 @@ export const projectsData: ProjectData[] = [
         id: 'portfolio',
         name: {de: 'Portfolio', en: 'Portfolio'},
         desc: {
-            en: 'This website. Built with React and TypeScript, animated with Motion and styled with Tailwind CSS.',
-            de: 'Diese Website. Gebaut mit React und TypeScript, animiert mit Motion und gestaltet mit Tailwind CSS.',
+            en: 'This website: bilingual (German and English), with project filter, dark mode and animations. Built with React and TypeScript, Tailwind CSS and Motion.',
+            de: 'Diese Website: zweisprachig (Deutsch und Englisch), mit Projektfilter, Dark Mode und Animationen. Gebaut mit React und TypeScript, Tailwind CSS und Motion.',
         },
         url: '/project-portfolio.webp',
         width: '1200',
@@ -200,8 +202,8 @@ export const projectsData: ProjectData[] = [
         id: 'ateliertage',
         name: {de: 'Elbinsel Kunst- und Ateliertage', en: 'Elbinsel Kunst- und Ateliertage'},
         desc: {
-            en: 'Information website for an art festival in Hamburg-Wilhelmsburg: program, artists and venues, filterable by neighborhood and location. Static site without a backend, hosted on Vercel.',
-            de: 'Informationsseite für ein Kunstfestival in Hamburg-Wilhelmsburg: Programm, Künstlerinnen und Künstler und Orte, filterbar nach Stadtteil und Ort. Statische Seite ohne Backend, gehostet auf Vercel.',
+            en: 'Website for the 14th Elbinsel Kunst- und Ateliertage 2026 in Hamburg-Wilhelmsburg: about 80 program entries at 17 venues, filterable by neighborhood and location. Static site without a backend, hosted on Vercel.',
+            de: 'Website für die 14. Elbinsel Kunst- und Ateliertage 2026 in Hamburg-Wilhelmsburg: rund 80 Programmeinträge an 17 Ausstellungsorten, filterbar nach Stadtteil und Ort. Statische Seite ohne Backend, gehostet auf Vercel.',
         },
         url: '/project-ateliertage.webp',
         width: '1200',
@@ -213,8 +215,8 @@ export const projectsData: ProjectData[] = [
         id: 'rodaappi',
         name: {de: 'RodaAppi (in Arbeit)', en: 'RodaAppi (work in progress)'},
         desc: {
-            en: 'Full stack web app for finding capoeira rodas and workshops by place and date. Spring Boot REST API with MongoDB and Google login, React frontend.',
-            de: 'Full-Stack-Web-App, um Capoeira-Rodas und Workshops nach Ort und Datum zu finden. REST-API mit Spring Boot, MongoDB und Google-Login, Frontend mit React.',
+            en: 'Full stack web app for finding capoeira rodas and workshops by place and date. REST API with Spring Boot 4 and Java 25, MongoDB, GitHub login (OAuth2) and a React frontend. Over 40 tests, CI with GitHub Actions and SonarQube Cloud.',
+            de: 'Full-Stack-Web-App, um Capoeira-Rodas und Workshops nach Ort und Datum zu finden. REST-API mit Spring Boot 4 und Java 25, MongoDB, GitHub-Login (OAuth2) und Frontend mit React. Über 40 Tests, CI mit GitHub Actions und SonarQube Cloud.',
         },
         url: '/project-rodaappi.webp',
         width: '1200',
