@@ -68,26 +68,26 @@ export const professions: {title: Localized; icon: ReactElement; text: Localized
         title: {de: 'Spieleentwicklung', en: 'Game Dev'},
         icon: <GamepadLineIcon />,
         text: {
-            en: 'In late 2020 I started teaching myself programming alongside my job, with a focus on making games. ' +
-                'For a long time I worked mainly with C++ and Unreal Engine on my own game projects. I feel comfortable programming gameplay mechanics and working with Blueprints, Niagara effects, materials and Animation Blueprints. ' +
-                'Currently I am expanding my knowledge on profiling and performance optimization. There is a small game in the works, and I am excited to share it with you soon!',
-            de: 'Ende 2020 habe ich angefangen, mir nebenberuflich das Programmieren beizubringen, mit Fokus auf Spieleentwicklung. ' +
-                'Lange habe ich vor allem mit C++ und der Unreal Engine an eigenen Spieleprojekten gearbeitet. Ich programmiere sicher Gameplay-Mechaniken und arbeite mit Blueprints, Niagara-Effekten, Materials und Animation Blueprints. ' +
-                'Aktuell vertiefe ich mein Wissen in Profiling und Performance-Optimierung. Ein kleines Spiel ist in Arbeit, und ich freue mich darauf, es bald zu zeigen!',
+            en: 'In late 2020 I started learning C++ and working with Unreal Engine, and game development has stayed with me ever since. ' +
+                'I am confident with Blueprints, Niagara effects, materials and Animation Blueprints. ' +
+                'I am particularly interested in profiling and performance optimization, and I am currently exploring what is new in Unreal Engine 5.9. ' +
+                'A small game is in the works and will be released at some point.',
+            de: 'Ende 2020 habe ich angefangen, C++ zu lernen und mit der Unreal Engine zu arbeiten. Mit Spieleentwicklung beschäftige ich mich bis heute. ' +
+                'Ich bin sicher im Umgang mit Blueprints, Niagara-Effekten, Materials und Animation Blueprints. ' +
+                'Besonders interessieren mich Profiling und Performance-Optimierung, und derzeit lerne ich die Neuerungen von Unreal Engine 5.9 kennen. ' +
+                'Ein kleines Spiel ist in Arbeit und wird irgendwann veröffentlicht.',
         },
     },
     {
         title: {de: 'Webentwicklung', en: 'Web Dev'},
         icon: <WindowLineIcon />,
         text: {
-            en: 'At the end of 2025 I shifted my focus towards web and app development. ' +
-                'From December 2025 to March 2026 I completed the "Java Developer" training at neuefische GmbH (online, 540 hours of hands-on programming) and received a certificate. ' +
-                'Creating this website was a lot of fun and is a testament to my dedication to grow as a developer. ' +
-                'I am currently working on several other personal projects, which will soon be presented on this website.',
-            de: 'Ende 2025 habe ich meinen Schwerpunkt auf Web- und App-Entwicklung verlegt. ' +
-                'Von Dezember 2025 bis März 2026 habe ich die Weiterbildung „Java Developer“ bei der neuefische GmbH absolviert (online, 540 Stunden Programmierpraxis) und mit einem Zertifikat abgeschlossen. ' +
-                'Diese Website zu bauen hat viel Spaß gemacht und zeigt, wie ernst es mir damit ist, mich als Entwickler weiterzuentwickeln. ' +
-                'Zurzeit arbeite ich an weiteren eigenen Projekten, die bald hier zu sehen sein werden.',
+            en: 'From December 2025 to March 2026 I completed the "Java Developer" training at neuefische GmbH (online, 540 hours of hands-on programming) and received a certificate. ' +
+                'The experience taught me a lot and helped me grow as a developer. ' +
+                'Since then I have been working on smaller projects of my own, such as RodaAppi.',
+            de: 'Von Dezember 2025 bis März 2026 habe ich die Weiterbildung „Java Developer“ bei der neuefische GmbH absolviert (online, 540 Stunden Programmierpraxis) und mit einem Zertifikat abgeschlossen. ' +
+                'Die Erfahrung war sehr lehrreich und hat mir geholfen, mich als Entwickler weiterzuentwickeln. ' +
+                'Seitdem arbeite ich an kleineren eigenen Projekten wie RodaAppi.',
         },
     },
     {
