@@ -71,7 +71,7 @@ export const professions: {title: Localized; icon: ReactElement; text: Localized
             en: 'In late 2020 I started learning C++ and working with Unreal Engine, and game development has stayed with me ever since. ' +
                 'I am confident with Blueprints, Niagara effects, materials and Animation Blueprints. ' +
                 'I am particularly interested in profiling and performance optimization, and I am currently exploring what is new in Unreal Engine 5.9. ' +
-                'A small game is in the works and will be released at some point.',
+                'A\u00a0small game is in the works and will be released at some point.',
             de: 'Ende 2020 habe ich angefangen, C++ zu lernen und mit der Unreal Engine zu arbeiten. Mit Spieleentwicklung beschäftige ich mich bis heute. ' +
                 'Ich bin sicher im Umgang mit Blueprints, Niagara-Effekten, Materials und Animation Blueprints. ' +
                 'Besonders interessieren mich Profiling und Performance-Optimierung, und derzeit lerne ich die Neuerungen von Unreal Engine 5.9 kennen. ' +
