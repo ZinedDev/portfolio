@@ -68,10 +68,10 @@ export const professions: {title: Localized; icon: ReactElement; text: Localized
         title: {de: 'Spieleentwicklung', en: 'Game Dev'},
         icon: <GamepadLineIcon />,
         text: {
-            en: 'In 2023 I decided to pick a new hobby: making games. ' +
+            en: 'In late 2020 I started teaching myself programming alongside my job, with a focus on making games. ' +
                 'Since then I have been learning C++ and Unreal Engine through working on personal projects. At this stage I feel comfortable programming and implementing gameplay mechanics as well as creating VFXs with Niagara. ' +
                 'Currently I am expanding my knowledge on profiling and performance optimization. There is a small game in the works, and I am excited to share it with you soon!',
-            de: '2023 habe ich mir ein neues Hobby gesucht: Spiele entwickeln. ' +
+            de: 'Ende 2020 habe ich angefangen, mir nebenberuflich das Programmieren beizubringen, mit Fokus auf Spieleentwicklung. ' +
                 'Seitdem lerne ich C++ und die Unreal Engine anhand eigener Projekte. Inzwischen programmiere ich sicher Gameplay-Mechaniken und erstelle visuelle Effekte mit Niagara. ' +
                 'Aktuell vertiefe ich mein Wissen in Profiling und Performance-Optimierung. Ein kleines Spiel ist in Arbeit, und ich freue mich darauf, es bald zu zeigen!',
         },
@@ -247,8 +247,8 @@ export const questions: {question: Localized; answer: Localized}[] = [
     {
         question: {en: 'What is your experience level concerning game development?', de: 'Wie viel Erfahrung hast du in der Spieleentwicklung?'},
         answer: {
-            en: 'I still have no professional experience making games, but after working on several personal game projects since 2022, I would consider myself an intermediate practitioner. Knowledgeable but still learning and improving.',
-            de: 'Beruflich habe ich noch keine Spiele entwickelt. Nach mehreren eigenen Spieleprojekten seit 2022 würde ich mich aber als fortgeschritten einschätzen: mit solidem Wissen, aber immer noch am Lernen und Verbessern.',
+            en: 'I still have no professional experience making games, but after working on several personal game projects since late 2020, I would consider myself an intermediate practitioner. Knowledgeable but still learning and improving.',
+            de: 'Beruflich habe ich noch keine Spiele entwickelt. Nach mehreren eigenen Spieleprojekten seit Ende 2020 würde ich mich aber als fortgeschritten einschätzen: mit solidem Wissen, aber immer noch am Lernen und Verbessern.',
         },
     },
     {
